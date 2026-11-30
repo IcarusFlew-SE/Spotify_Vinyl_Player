@@ -103,7 +103,6 @@ The first two come from Spotify's February 2026 API changes. They're **fixed in 
 |---|---|
 | Spotify no longer tells apps whether an account is Free or Premium | **Fixed:** *Play here* shows unless the account is known to be Free. A Free account is recognised from Spotify's "Premium required" reply: it sees one message, then gets follow mode for the session. |
 | Playlist songs moved to `/playlists/{id}/items`, and only for playlists you **own or collaborate on** | **Fixed:** Studify uses the new path and falls back to the old one. Followed playlists explain that they can still be played from the shelf. |
-| Not yet tried with real accounts | **Open:** run the [real-account test checklist](docs/TEST_CHECKLIST.md) before calling it 2.0 stable |
 | The security header (CSP) only reports for now | **Open:** switch it to enforcing after part E of the checklist |
 
 ## Version history
@@ -124,7 +123,7 @@ Full details: [docs/CHANGELOG.md](docs/CHANGELOG.md).
 ### Next up (proposed, see the research doc)
 - [x] Fix the two February 2026 API issues above (waiting for the real-account check)
 - [x] Offline handling, request timeouts, saved lyrics and shelf, smarter polling, lyrics prefetch
-- [ ] **Play directly on Studify:** start *Play here* automatically when nothing is playing, so you don't have to open Spotify first (Premium, computer)
+- [x] **Play directly on Studify:** start *Play here* automatically when nothing is playing, so you don't have to open Spotify first (Premium, computer)
 - [ ] **Shuffle** and **repeat** buttons
 - [ ] **Volume** slider
 - [ ] **Play next / Add to queue** on track rows, and a "Up next" list
